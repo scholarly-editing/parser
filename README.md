@@ -21,6 +21,7 @@ The core is written in Rust and is available as a command-line program, a Python
 | [`cli`](cli/README.md) | `sep` command-line program |
 | [`python/py-parser`](python/py-parser/README.md) | Python `Passage` binding |
 | [`wasm`](wasm/README.md) | JavaScript/WebAssembly API and Vitest suite |
+| [`crates/editor-ui`](crates/editor-ui/README.md) | `winit`/`wgpu` rendering scaffold for desktop and the browser |
 
 ## Quick start
 

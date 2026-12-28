@@ -4,6 +4,7 @@ members = [
     "wasm/parser-wasm",
     "cli",
     "config-deserializer",
+    "editor-ui",
     "parser",
     "python/py-parser",
 ]

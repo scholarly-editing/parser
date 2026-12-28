@@ -1,0 +1,36 @@
+<!doctype html>
+<!--
+  Build and serve from the repository root:
+    wasm-pack build crates/editor-ui --target web
+    python3 -m http.server 8080 -d crates/editor-ui
+  Then open http://localhost:8080
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Editor</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+      }
+      /* The canvas needs a size from CSS: its width/height attributes are managed by wgpu. */
+      #editor {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="editor"></canvas>
+    <script type="module">
+      import init, { run_on_canvas } from "./pkg/editor_ui.js";
+
+      await init();
+      run_on_canvas("editor");
+    </script>
+  </body>
+</html>
